@@ -60,6 +60,16 @@
       "downloaded_at": "2026-06-07",
       "size_bytes": 558607,
       "sha256": "e86222f6ea84241a221ab1787036907d75db20933c54fd7db8b8b4511c80e342"
+    },
+    {
+      "period": "2027-h1",
+      "kind": "results-presentation",
+      "title": "Sonova H1 2026/27 Results Presentation",
+      "source_url": "https://www.sonova.com/wp-content/uploads/2026/11/HY_26-27_Presentation.pdf",
+      "local_file": "2027-h1/results-presentation.md",
+      "downloaded_at": "2026-12-11",
+      "size_bytes": 1093941,
+      "sha256": "7f9a989d913a3c1bdeb195d4e6f6fc2486561484db3fbc248ee7c0b6d636df71"
     }
   ]
 }
