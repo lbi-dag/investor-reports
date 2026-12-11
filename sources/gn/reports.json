@@ -50,6 +50,36 @@
       "downloaded_at": "2026-08-25",
       "size_bytes": 1472348,
       "sha256": "fad18b263ebfa5fbc557eeacea0e8db51e3f635d1b57223301a75b3702435cdb"
+    },
+    {
+      "period": "2026-h1",
+      "kind": "interim-report",
+      "title": "GN Interim Report Q2 2026",
+      "source_url": "https://www.gn.com/-/media/Files/Financial-Download-Center/2026/Q3/GN-Interim-Report-Q2-2026.pdf",
+      "local_file": "2026-h1/interim-report.md",
+      "downloaded_at": "2026-12-11",
+      "size_bytes": 1032636,
+      "sha256": "a7253ff2e8432849db34dcc0a617a5c626a57104e11c116e82ac08eab467ff35"
+    },
+    {
+      "period": "2026-9m",
+      "kind": "conference-call-presentation",
+      "title": "GN Q3 2026 Conference Call Presentation",
+      "source_url": "https://www.gn.com/-/media/Files/Financial-Download-Center/2026/Q4/GN-Q3-2026-conference-call.pdf",
+      "local_file": "2026-9m/conference-call-presentation.md",
+      "downloaded_at": "2026-12-11",
+      "size_bytes": 1176181,
+      "sha256": "91c45a84be88904e352bb471c54fe0db841c6df4140002f9308fd984e4ba8522"
+    },
+    {
+      "period": "2026-9m",
+      "kind": "interim-report",
+      "title": "GN Interim Report Q3 2026",
+      "source_url": "https://www.gn.com/-/media/Files/Financial-Download-Center/2026/Q4/GN-Interim-Report-Q3-2026.pdf",
+      "local_file": "2026-9m/interim-report.md",
+      "downloaded_at": "2026-12-11",
+      "size_bytes": 1005374,
+      "sha256": "bc01faec7cff0580c057aca2580d36d2f5ced6068074a99ab180ec0665e8554b"
     }
   ]
 }
